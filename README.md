@@ -1,4 +1,4 @@
 # TIC-TAC-TOE
 my projects 
 <br>
-Author- Arnav Ramdas Gole
+Author- Arnav Ramdas Gole(VIT Mumbai)
